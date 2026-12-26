@@ -1,0 +1,56 @@
+
+body {
+    font-family: Arial;
+    background: linear-gradient(to right, #ff9966, #ff5e62);
+    padding: 40px;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+}
+
+p {
+    text-align: center;
+    color: white;
+    font-size: 17px;
+}
+
+table {
+    width: 80%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
+}
+
+th {
+    background-color: #7f1d1d;
+    color: white;
+    padding: 15px;
+}
+
+td {
+    padding: 13px;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background-color: #fff0e6;
+}
+
+tr:nth-child(odd) {
+    background-color: white;
+}
+
+tr:hover {
+    background-color: #ffd6c2;
+    cursor: pointer;
+}
+
+td:last-child {
+    color: green;
+    font-weight: bold;
+}
